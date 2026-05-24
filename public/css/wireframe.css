@@ -1,0 +1,68 @@
+/* Wireframe visual adjustments to match hand-drawn mock */
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Inter:wght@300;400;600;700&display=swap');
+
+:root{
+  --wire-border:#bfbfbf;
+  --wire-accent:#333;
+}
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  color: #222;
+}
+.container.wireframe {
+  max-width: 1100px;
+  margin: 14px auto;
+}
+h2.wire-title {
+  font-family: 'Patrick Hand', cursive;
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+.count-badge {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 14px;
+}
+.table.wire-table {
+  border: 3px solid var(--wire-border);
+  border-collapse: separate; /* keep outer border visible */
+  border-spacing: 0;
+  box-shadow: 0 2px 0 rgba(0,0,0,0.02);
+  background: #fff;
+}
+.table.wire-table th, .table.wire-table td {
+  border: 1px solid var(--wire-border) !important;
+  padding: 20px 20px;
+  vertical-align: middle;
+}
+.table.wire-table thead th {
+  background: transparent;
+  font-weight: 700;
+  text-align: left;
+}
+.icon-svg { width: 20px; height: 20px; vertical-align: middle; }
+.btn.wire-btn, .wire-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--wire-accent);
+  background: #fff;
+  padding: 6px 10px;
+  min-width: 40px;
+  height: 40px;
+  border-radius: 6px;
+}
+.rating { display: inline-flex; gap: 6px; align-items: center; }
+/* Make form area match wireframe spacing */
+.form-wire { max-width: 520px; }
+.form-wire .form-label { font-weight: 600; }
+
+/* Narrow icon column */
+.col-icon { width: 72px; text-align: center; }
+
+/* Sketchy effect: subtle inner shadow and offset border to mimic hand-drawn */
+.table.wire-table { box-shadow: inset 0 -4px 0 rgba(0,0,0,0.02); }
+
+@media (max-width: 700px) {
+  .table.wire-table th, .table.wire-table td { padding: 12px; }
+}
